@@ -284,7 +284,7 @@ namespace HK416Simulator.UI
                 new Vector2(94f, -306f), new Vector2(166f, 54f), () => _mechanics.CloseDustCover());
 
             CreateSizedButton(leftCol, "BtnJamDrill", "模拟未闭锁故障", 18, new Color(0.32f, 0.22f, 0.14f, 0.95f),
-                new Vector2(94f, -372f), new Vector2(166f, 54f), () => _mechanics.TriggerOutOfBatteryJam());
+                new Vector2(94f, -372f), new Vector2(166f, 54f), () => _mechanics.TriggerOutOfBatteryMalfunction());
 
             CreateSizedButton(leftCol, "BtnResetCam", "重置全景视角", 18, ColBtnNormal,
                 new Vector2(94f, -430f), new Vector2(166f, 44f), () => _cameraCtrl.ApplyPreset(CameraPreset.FullOverview));
